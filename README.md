@@ -1,17 +1,17 @@
-# Brief Introduction to Check Qt
+# Brief Introduction to Check Qt with UI config
 **该项目旨在备份 MinGW 编译器在 C++ 语言下基于 Qt 开发软件的框架，任何满足条件的软件都可以直接套用该模板进行开发。**</br>
 **This project aims to back up the framework of MinGW compiler developing software based on Qt in C++ language, and any software that meets the requirements can be directly developed by applying this template.**</br>
 
-Current Version: **V2.3**. The following functions have been realized:
+Current Version: **V1.1**. The following functions have been realized:
 - 头文件、源文件等模块化，且分别位于 `include` 和 `src` 目录。
-- 可读取资源文件，放置在 `resource` 中。
+- 可读取资源文件，放置在 `resource` 中，包含 Qt Creator 的 `*.ui` 文件。
 - 配置完成了 CMake 选项，并生成了 Release 版软件目录，见 `build/Release`。
 - 包含了专用于 Qt 的 `.vscode` 配置文件，但 JSON 具体配置需根据特定计算机进行调整。
 - 加入了 `icon_config.rc`，配置了图标文件。
 - 增设了安装包配置文件（详见 `installer/config/` 和 `installer/packages`），并用批处理文件 `create_installer.bat` 创建安装包。
 
 - The header files and source files are modularized and located in the `include` and `src` directories respectively.
-- The resource file to be read is placed in `resource`.
+- The resource file to be read is placed in `resource`, including the `*.ui` file of Qt Creator.
 - The CMake option is configured, and the Release software directory is generated, which is located in `build/Release`.
 - The `.vscode` configuration file dedicated to Qt is already included. However, the JSON configuration needs to be adjusted according to the situation of a specific computer.
 - The `icon_config.rc` is added and the icon file is configured.

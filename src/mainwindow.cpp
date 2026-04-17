@@ -1,17 +1,7 @@
 #include "mainwindow.h"
+#include "ui_mainwindow.h"
 
-#include <QtCore/qlogging.h>
-#include <QtCore/qnamespace.h>
-
-#include <iostream>
-#include <QThread>
-#include <QWidget>
-
-#include "ui.h"
-
-MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent) {
-    std::cout << "MainWindow threadId: " << QThread::currentThreadId() << std::endl;
-    ui = new Ui::MainWindow();
+MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent), ui(new Ui::MainWindow) {
     ui->setupUi(this);
 }
 
